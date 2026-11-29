@@ -1,0 +1,69 @@
+@bases|est|lo-basico/que-es-el-adn/|bases
+Q: ¿Cuáles son las cuatro bases nitrogenadas del ADN?
+= Adenina, timina, guanina y citosina
+- Adenina, uracilo, guanina y citosina
+- Adenina, timina, glicina y citosina
+- Alanina, timina, guanina y citosina
+X: El ADN usa A, T, G y C. El uracilo sustituye a la timina en el ARN, y la glicina y la alanina son aminoácidos, no bases.
+q: What are the four nitrogenous bases of DNA?
+= Adenine, thymine, guanine and cytosine
+- Adenine, uracil, guanine and cytosine
+- Adenine, thymine, glycine and cytosine
+- Alanine, thymine, guanine and cytosine
+x: DNA uses A, T, G and C. Uracil replaces thymine in RNA, and glycine and alanine are amino acids, not bases.
+
+@herencia|est|herencia/las-leyes-de-mendel/|guisantes
+Q: ¿Con qué planta hizo Gregor Mendel sus famosos experimentos de herencia?
+= Con guisantes
+- Con maíz
+- Con trigo
+- Con judías
+X: Mendel cruzó miles de plantas de guisante en el huerto de su monasterio de Brno y describió cómo se transmiten los rasgos.
+q: Which plant did Gregor Mendel use for his famous heredity experiments?
+= Peas
+- Maize
+- Wheat
+- Beans
+x: Mendel crossed thousands of pea plants in his monastery garden in Brno and described how traits are passed on.
+
+@diagnostico|est|diagnostico/consejo-genetico/|consejo genético
+Q: ¿Qué es el consejo genético?
+= Un proceso en el que un profesional explica el riesgo genético, las pruebas posibles y sus consecuencias, para que la persona decida informada
+- Una recomendación obligatoria sobre si tener hijos
+- Un análisis de sangre automático
+- Un seguro médico para enfermedades hereditarias
+X: El consejo genético acompaña antes y después de una prueba: interpreta la historia familiar, explica qué puede y qué no puede decir el resultado y respeta las decisiones de la persona.
+q: What is genetic counselling?
+= A process in which a professional explains genetic risk, the possible tests and their consequences, so the person can make an informed decision
+- A mandatory recommendation on whether to have children
+- An automatic blood test
+- A health insurance policy for hereditary diseases
+x: Genetic counselling supports people before and after a test: it interprets the family history, explains what a result can and cannot say and respects the person's choices.
+
+@reproduccion|est|embarazo-y-reproduccion/diagnostico-prenatal-paso-a-paso/|amniocentesis
+Q: ¿Qué prueba prenatal obtiene líquido amniótico con una aguja, habitualmente a partir de la semana 15?
+= La amniocentesis
+- La biopsia corial
+- La ecografía morfológica
+- El test prenatal no invasivo
+X: La amniocentesis permite estudiar los cromosomas y genes del feto. La biopsia corial se hace antes, hacia las semanas 11-14, sobre la placenta.
+q: Which prenatal test draws amniotic fluid with a needle, usually from week 15?
+= Amniocentesis
+- Chorionic villus sampling
+- The anomaly scan
+- Non-invasive prenatal testing
+x: Amniocentesis allows the baby's chromosomes and genes to be studied. Chorionic villus sampling is done earlier, around weeks 11-14, on the placenta.
+
+@enfermedades|est|enfermedades/fibrosis-quistica/|CFTR
+Q: ¿Qué gen está alterado en la fibrosis quística?
+= CFTR
+- HTT
+- DMD
+- FMR1
+X: CFTR codifica un canal de cloro. Si falla, las secreciones se espesan en pulmones, páncreas e intestino. HTT es el gen de Huntington, DMD el de Duchenne y FMR1 el del X frágil.
+q: Which gene is altered in cystic fibrosis?
+= CFTR
+- HTT
+- DMD
+- FMR1
+x: CFTR codes for a chloride channel. When it fails, secretions thicken in the lungs, pancreas and gut. HTT is the Huntington gene, DMD the Duchenne gene and FMR1 the fragile X gene.

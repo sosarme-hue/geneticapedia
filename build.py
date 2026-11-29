@@ -644,6 +644,9 @@ def main():
         os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
         with open(os.path.join(OUT, "assets", f"search-{lang}.json"), "w", encoding="utf-8") as f:
             json.dump(search, f, ensure_ascii=False)
+    # exámenes tipo test (5 preguntas gratuitas; el examen completo está en medpedia.net)
+    import subprocess, sys
+    subprocess.run([sys.executable, os.path.join(ROOT, "examenes", "post.py"), OUT], check=True)
     # sitemap
     for dp, dn, fn in os.walk(OUT):
         for f in fn:

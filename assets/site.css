@@ -550,3 +550,7 @@ sup.cite a:hover{text-decoration:underline}
 @media (prefers-reduced-motion:reduce){.heroimgs .layer{animation:none}}
 .heroimgs .layer span{animation:fadein .6s .5s ease both}
 @media (prefers-reduced-motion:reduce){.heroimgs .layer span{animation:none}}
+
+/* Logotipo destacado en la cabecera */
+.brand{gap:12px;font-size:23px}.brand .sym{width:48px;height:48px;border:0;flex:0 0 48px}.brand .sym img{width:48px!important;height:48px!important}
+@media (max-width:600px){.brand{gap:9px;font-size:20px}.brand .sym{width:38px;height:38px;flex-basis:38px}.brand .sym img{width:38px!important;height:38px!important}}
