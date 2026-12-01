@@ -647,6 +647,9 @@ def main():
     # exámenes tipo test (5 preguntas gratuitas; el examen completo está en medpedia.net)
     import subprocess, sys
     subprocess.run([sys.executable, os.path.join(ROOT, "examenes", "post.py"), OUT], check=True)
+    # congresos (ES congresos/, EN en/congresses/): página, tarjeta en portada, enlaces en menú y pie y buscador.
+    # Va después de los exámenes (pone el enlace junto a «Exámenes»). Datos: /mnt/project-files/eventos-pedias/datos o tools/congresos/datos
+    subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "congresos", "congresos.py"), OUT, "geneticapedia"], check=True)
     # sitemap
     for dp, dn, fn in os.walk(OUT):
         for f in fn:
