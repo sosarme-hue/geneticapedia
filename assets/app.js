@@ -296,9 +296,9 @@ gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user
   document.addEventListener('avisocookies',function(e){if(e.detail&&e.detail.estadisticas)cargar();else{if(window.gaCargado)gtag('consent','update',{analytics_storage:'denied'});borrar();}});
 })();
 /* Aviso de cookies: configuración (versión 2, la misma que las otras webs con Google Analytics) */
-window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#24448a",texto:"#ffffff",version:2,textos:{
-  es:{p:'Usamos lo necesario para que la web funcione y, si lo aceptas, Google Analytics para saber qué páginas se visitan y mejorar la web. No usamos cookies de publicidad. Puedes cambiar de opinión cuando quieras en «Configurar cookies», al pie de la página.',estD:'Google Analytics: qué páginas se visitan y desde dónde llegan las visitas, de forma agregada. Solo si lo aceptas.'},
-  en:{p:'We use what is needed for the site to work and, if you accept, Google Analytics to see which pages are visited and improve the site. We do not use advertising cookies. You can change your mind at any time in “Cookie settings” at the bottom of the page.',estD:'Google Analytics: which pages are visited and where visits come from, in aggregate. Only if you accept.'}}};
+window.AVISO_COOKIES={anunciosGoogle:true,politica:{es:"/cookies/",en:"/en/cookies/"},color:"#24448a",texto:"#ffffff",version:2,textos:{
+  es:{p:'Usamos lo necesario para que la web funcione y, si lo aceptas, Google Analytics para saber qué páginas se visitan y mejorar la web. Los anuncios de Google AdSense tienen su propio aviso de consentimiento, de Google. Puedes cambiar de opinión cuando quieras en «Configurar cookies», al pie de la página.',estD:'Google Analytics: qué páginas se visitan y desde dónde llegan las visitas, de forma agregada. Solo si lo aceptas.',pub:'Publicidad (Google AdSense)',pubD:'El permiso para los anuncios se da y se cambia en el aviso de Google, no aquí.',pubBtn:'Cambiar mi elección sobre anuncios'},
+  en:{p:'We use what is needed for the site to work and, if you accept, Google Analytics to see which pages are visited and improve the site. Google AdSense ads have their own consent message, from Google. You can change your mind at any time in “Cookie settings” at the bottom of the page.',estD:'Google Analytics: which pages are visited and where visits come from, in aggregate. Only if you accept.',pub:'Advertising (Google AdSense)',pubD:'Consent for ads is given and changed in Google’s own message, not here.',pubBtn:'Change my ad choices'}}};
 /* Aviso de cookies (RGPD / LSSI) · común a celebraciones.org, catdogpedia.com y worldwinepedia.com · 2026-11-08
    Configuración: window.AVISO_COOKIES = {politica: {es: '/cookies.html', en: ...}, color: '#123', texto: '#fff'} antes de este bloque.
    Categorías: necesarias (siempre), estadisticas, publicidad. Se guarda en localStorage 'aviso-cookies' 12 meses.
@@ -356,7 +356,7 @@ window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#24448a
     var fila = function (k, nom, des) { return '<label class="avcat"><span><b>' + nom + '</b><small>' + des + '</small></span><input type="checkbox" data-k="' + k + '"' + (v[k] ? ' checked' : '') + '></label>'; };
     montar().innerHTML = '<h2 id="avc-t">🍪 ' + t.t + '</h2><p><a href="' + POL + '">' + t.mas + '</a></p>' +
       '<div class="avcat"><span><b>' + t.nec + '</b><small>' + t.necD + '</small></span><span class="fijo">' + t.siempre + '</span></div>' +
-      fila('estadisticas', t.est, t.estD) + fila('publicidad', t.pub, t.pubD) +
+      fila('estadisticas', t.est, t.estD) + (C.anunciosGoogle ? '<div class="avcat"><span><b>' + t.pub + '</b><small>' + t.pubD + '</small>' + (window.googlefc && googlefc.showRevocationMessage ? '<button type="button" class="sec" data-a="anuncios" style="margin-top:8px;flex:none">' + t.pubBtn + '</button>' : '') + '</span></div>' : fila('publicidad', t.pub, t.pubD)) +
       '<div class="avb" style="margin-top:6px"><button type="button" data-a="no">' + t.no + '</button><button type="button" class="sec" data-a="guardar">' + t.guardar + '</button><button type="button" data-a="ok">' + t.todo + '</button></div>';
     eventos();
   }
@@ -367,7 +367,8 @@ window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#24448a
         if (a === 'ok') guardar(1, 1);
         else if (a === 'no') guardar(0, 0);
         else if (a === 'conf') { vistaConfig(); var i = caja.querySelector('input'); if (i) i.focus(); }
-        else if (a === 'guardar') guardar(caja.querySelector('[data-k=estadisticas]').checked, caja.querySelector('[data-k=publicidad]').checked);
+        else if (a === 'guardar') { var pk = caja.querySelector('[data-k=publicidad]'); guardar(caja.querySelector('[data-k=estadisticas]').checked, pk ? pk.checked : 0); }
+        else if (a === 'anuncios') { cerrar(); try { googlefc.showRevocationMessage(); } catch (e) {} }
       };
     });
   }
@@ -388,7 +389,23 @@ window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#24448a
   function inicio() {
     var v = leer();
     enlacePie();
-    if (v) activar(v); else abrir(false);
+    if (v) activar(v); else if (C.anunciosGoogle) trasCMP(function () { if (!leer()) abrir(false); }); else abrir(false);
+  }
+  /* Si el aviso europeo de Google (CMP, TCF v2.2) está en pantalla, el nuestro espera a que se cierre para no solaparse. */
+  function trasCMP(cb) {
+    var hecho = false, t0 = Date.now(), visto = false;
+    function ya() { if (!hecho) { hecho = true; setTimeout(cb, 300); } }
+    (function buscar() {
+      if (typeof window.__tcfapi === 'function') {
+        try { window.__tcfapi('addEventListener', 2, function (tc, ok) {
+          if (!ok || !tc) return;
+          if (tc.eventStatus === 'cmpuishown') visto = true;
+          else if (tc.eventStatus === 'tcloaded' || tc.eventStatus === 'useractioncomplete') ya();
+        }); } catch (e) { ya(); }
+        setTimeout(function () { if (!visto) ya(); }, 8000);
+      } else if (Date.now() - t0 < 3500) setTimeout(buscar, 250);
+      else ya();
+    })();
   }
   window.avisoCookies = { abrir: function () { abrir(true); }, permiso: function (k) { var v = leer(); return !!(v && v[k]); } };
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', inicio); else inicio();
