@@ -222,6 +222,7 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
 <link rel="stylesheet" href="{r}assets/site.css?v={V}">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6250668607782976" crossorigin="anonymous"></script>
 </head>
 <body>
 <a class="skip" href="#main">{t['skip']}</a>
