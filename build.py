@@ -13,7 +13,7 @@ SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "dist")
 SITE = "https://geneticapedia.com/"
 TODAY = "2026-11-20"
-MAIL = "partenopides@gmail.com"
+MAIL = "info@medpedia.net"
 import hashlib
 V = hashlib.md5(b"".join(open(os.path.join(ROOT, "assets", f), "rb").read() for f in ("site.css", "app.js"))).hexdigest()[:8]
 

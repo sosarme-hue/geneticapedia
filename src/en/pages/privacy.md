@@ -9,4 +9,4 @@ Fonts are loaded from Google Fonts, which may log your IP address under its own 
 
 **Visitor statistics**: if you accept them in the cookie notice, we use **Google Analytics** (Google Ireland Ltd.) to learn, in aggregate, which pages are visited and where visits come from. To do so Google processes technical data such as a cookie identifier, your browser and an approximate location; IP addresses are not stored. The legal basis is your consent, which you can withdraw at any time in “Cookie settings” at the bottom of the page. If you do not accept, Google Analytics is not loaded. We do not use advertising. More details in the [cookie policy](../cookies/).
 
-**Data controller**: Alejandro Rosàs Navarro · [partenopides@gmail.com](mailto:partenopides@gmail.com)
+**Data controller**: Alejandro Rosàs Navarro · [info@medpedia.net](mailto:info@medpedia.net)

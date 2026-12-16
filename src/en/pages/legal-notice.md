@@ -5,7 +5,7 @@ eyebrow: Project
 ---
 ## Owner
 
-Alejandro Rosàs Navarro · NIF 35056148P · Calle Blaumar 19, bajos 1.ª, Sant Pere de Ribes (Barcelona, Spain) · [partenopides@gmail.com](mailto:partenopides@gmail.com)
+Alejandro Rosàs Navarro · NIF 35056148P · Calle Blaumar 19, bajos 1.ª, Sant Pere de Ribes (Barcelona, Spain) · [info@medpedia.net](mailto:info@medpedia.net)
 
 ## What Geneticapedia is
 

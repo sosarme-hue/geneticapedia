@@ -21,4 +21,4 @@ Geneticapedia es una enciclopedia divulgativa. **No ofrece diagnóstico, tratami
 
 ## Contacto
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)

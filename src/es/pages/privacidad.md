@@ -11,4 +11,4 @@ El servidor de alojamiento (Hostinger) puede registrar datos técnicos de las vi
 
 **Estadísticas de visitas**: si las aceptas en el aviso de cookies, usamos **Google Analytics** (Google Ireland Ltd.) para saber, de forma agregada, qué páginas se visitan y desde dónde llegan las visitas. Google trata para ello datos técnicos como un identificador de la cookie, el navegador y una ubicación aproximada; la dirección IP no se guarda. La base legal es tu consentimiento, que puedes retirar cuando quieras en «Configurar cookies», al pie de la página. Si no aceptas, Google Analytics no se carga. No usamos publicidad. Más detalles en la [política de cookies](../cookies/).
 
-**Responsable**: Alejandro Rosàs Navarro · [partenopides@gmail.com](mailto:partenopides@gmail.com)
+**Responsable**: Alejandro Rosàs Navarro · [info@medpedia.net](mailto:info@medpedia.net)

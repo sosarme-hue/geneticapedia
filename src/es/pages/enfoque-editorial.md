@@ -25,7 +25,7 @@ Contamos la historia de la genética con sus protagonistas menos conocidos, como
 
 ## Fechas de actualización y correcciones
 
-Cada artículo indica cuándo se actualizó. Si encuentras un error, escríbenos a [partenopides@gmail.com](mailto:partenopides@gmail.com) y lo revisaremos.
+Cada artículo indica cuándo se actualizó. Si encuentras un error, escríbenos a [info@medpedia.net](mailto:info@medpedia.net) y lo revisaremos.
 
 ## Red de webs
 
