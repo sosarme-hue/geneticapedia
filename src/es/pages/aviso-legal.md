@@ -5,7 +5,7 @@ eyebrow: Proyecto
 ---
 ## Titular
 
-Alejandro Rosàs Navarro · NIF 35056148P · Calle Blaumar 19, bajos 1.ª, Sant Pere de Ribes (Barcelona) · [partenopides@gmail.com](mailto:partenopides@gmail.com)
+Alejandro Rosàs Navarro · NIF 35056148P · Calle Blaumar 19, bajos 1.ª, Sant Pere de Ribes (Barcelona) · [info@medpedia.net](mailto:info@medpedia.net)
 
 Médico de familia, especialista en Medicina Preventiva y Salud Pública, con más de 38 años de experiencia en atención primaria. Colegiado en Barcelona con el número 28574.
 

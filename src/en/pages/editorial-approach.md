@@ -17,4 +17,4 @@ Genes matter, but they rarely decide everything. We present probabilities as pro
 
 ## Corrections
 
-Each article shows when it was last updated. If you spot a mistake, write to [partenopides@gmail.com](mailto:partenopides@gmail.com).
+Each article shows when it was last updated. If you spot a mistake, write to [info@medpedia.net](mailto:info@medpedia.net).
